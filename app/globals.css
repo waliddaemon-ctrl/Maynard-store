@@ -3,7 +3,8 @@
 @tailwind utilities;
 
 :root { --gold: #d4af37; --gold-soft: #f3dc9a; }
-html { scroll-behavior: smooth; }
+html, body { max-width: 100%; overflow-x: hidden; scroll-behavior: smooth; }
+
 body {
   font-family: var(--font-cairo), system-ui, sans-serif; background: #07070a; color: #ececf1;
   background-image: radial-gradient(ellipse 70% 40% at 50% -5%, rgba(212,175,55,.13), transparent 70%);
