@@ -1,4 +1,4 @@
-# MAYNARD'S STORE — Exclusive Edition
+ # MAYNARD'S STORE — Exclusive Edition
 
 متجر Next.js 14 + Supabase، عربي RTL، خفيف (بلا مكتبات واجهة ثقيلة، لوحة التحكم تُحمَّل تبويباً تبويباً).
 
