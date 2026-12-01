@@ -10,7 +10,6 @@ export const metadata = {
   title: { default: `${BRAND} — Exclusive Edition`, template: `%s | ${BRAND}` },
   description: 'متجر MAYNARD\'S STORE — إصدارات حصرية بتوصيل لكل الولايات الـ58 والدفع عند الاستلام.',
   icons: { icon: '/favicon.png', apple: '/logo-512.webp' },
-  manifest: '/manifest.webmanifest',
   openGraph: { type: 'website', siteName: BRAND, locale: 'ar_DZ', images: [{ url: '/logo-512.webp', width: 192, height: 192 }] },
   twitter: { card: 'summary' }
 };
