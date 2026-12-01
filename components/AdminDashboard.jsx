@@ -27,13 +27,13 @@ export default function AdminDashboard() {
 
   return (
     <div className="max-w-7xl mx-auto px-4 py-5">
-      <div className="flex items-center justify-between gap-3 mb-4">
+      <div className="flex flex-wrap items-center justify-between gap-3 mb-4">
         <div className="flex items-center gap-3">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src="/logo-128.webp" alt="" width="40" height="40" className="rounded-full" />
-          <Wordmark className="text-lg" />
+          <Wordmark className="text-sm sm:text-lg whitespace-nowrap" />
         </div>
-        <div className="flex gap-2">
+        <div className="flex gap-2 shrink-0">
           <a href="/" target="_blank" rel="noopener noreferrer" className="btn-ghost">المتجر ↗</a>
           <button onClick={logout} className="btn-ghost !border-red-500/40 !text-red-300">خروج</button>
         </div>
