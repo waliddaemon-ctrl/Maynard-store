@@ -19,13 +19,13 @@ export default async function ShopLayout({ children }) {
       )}
       <header className="sticky top-0 z-40 bar-blur">
         <div className="max-w-6xl mx-auto px-4 py-2.5 flex items-center justify-between gap-3">
-          <Link href="/" className="flex items-center gap-3" aria-label="الرئيسية">
+          <Link href="/" className="flex items-center gap-2 sm:gap-3 min-w-0 shrink" aria-label="الرئيسية">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src="/logo-128.webp" alt="" width="44" height="44" className="rounded-full" />
-            <Wordmark name={s.brand} className="text-lg sm:text-xl" />
+            <Wordmark name={s.brand} className="text-sm sm:text-xl whitespace-nowrap" />
           </Link>
-          <nav className="flex items-center gap-4 text-sm text-gray-300">
-            <Link href="/#products" className="hover:text-gold-300">المتجر</Link>
+          <nav className="flex items-center gap-3 sm:gap-4 text-xs sm:text-sm text-gray-300 shrink-0 whitespace-nowrap">
+            <Link href="/#products" className="hover:text-gold-300 hidden sm:block">المتجر</Link>
             <Link href="/track" className="hover:text-gold-300">تتبّع طلبك</Link>
             <Link href="/policy" className="hover:text-gold-300 hidden sm:block">الضمان والإرجاع</Link>
             {s.whatsapp && <a href={`https://wa.me/${s.whatsapp}`} target="_blank" rel="noopener noreferrer" className="btn-gold rounded-full px-4 py-1.5 text-xs">واتساب</a>}
